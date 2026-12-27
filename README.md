@@ -41,13 +41,7 @@ This project is an interactive **Employee Analytics Dashboard** built using **Mi
 
 > Add screenshots of your dashboard in the `screenshots` folder and display them here.
 
-Example:
 
-![Dashboard](screenshots/dashboard.png)
-
----
-
-## Repository Structure
 
 ```
 employee-analytics-dashboard/
